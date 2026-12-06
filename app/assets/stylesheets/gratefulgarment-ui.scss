@@ -91,7 +91,8 @@ table.users-table tr.additional-organization-row td {
 /* Category Nav Styles */
 #category_nav.nav-pills > li.active > a,
 #category_nav.nav-pills > li.active > a:hover,
-#category_nav.nav-pills > li.active > a:focus {
+#category_nav.nav-pills > li.active > a:focus,
+#category_nav.nav-pills .nav-link.active {
   background-color: #6a81a9;
   border: #6a81a9;
 }
